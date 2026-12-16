@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 510">
+<title>Engines of Ruin</title>
+<defs><linearGradient id="a" y2="1"><stop stop-color="#26342c"/><stop offset="1" stop-color="#141b17"/></linearGradient><pattern id="b" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0v38" fill="none" stroke="#a4b68b" opacity=".13"/></pattern></defs>
+<rect width="800" height="510" fill="url(#a)"/><rect width="800" height="510" fill="url(#b)"/>
+<path d="M38 38h724v434H38z" fill="none" stroke="#7f8b70" stroke-width="2"/>
+<path d="M89 118h103m413 274h107M85 145h630M85 368h630" fill="none" stroke="#d8a66d" stroke-width="3"/>
+<text x="400" y="251" text-anchor="middle" fill="#eee8d5" font-family="sans-serif" font-size="99" font-weight="900" letter-spacing="3">ENGINES</text>
+<text x="400" y="340" text-anchor="middle" fill="#eee8d5" font-family="sans-serif" font-size="88" font-weight="700" letter-spacing="9">OF RUIN</text>
+</svg>
